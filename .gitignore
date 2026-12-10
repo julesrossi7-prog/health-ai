@@ -1,0 +1,7 @@
+.DS_Store
+node_modules/
+dist/
+*.mp4
+outputs/Video Mockup.html
+/work/*
+!/work/build/
